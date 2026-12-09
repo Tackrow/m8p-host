@@ -5,15 +5,15 @@ M8P Host は、iPhone・iPad・Mac の M8P から自分の Mac に接続して�
 
 ## ダウンロード
 
-配布準備中です。初回リリース公開後は [Releases](https://github.com/Tackrow/m8p-host/releases) からダウンロードできます。
+最新版は [M8P Host のダウンロード](https://github.com/Tackrow/m8p-host/releases/latest/download/M8P-Host-latest.dmg) または [Releases](https://github.com/Tackrow/m8p-host/releases/latest) から取得できます。
 
-公開後のインストール手順:
+インストール手順:
 
 1. `M8P-Host-latest.dmg` をダウンロードして開く
 2. `M8P Host` を `Applications` へドラッグ
 3. アプリを起動し、画面収録・アクセシビリティなどの必要な権限を許可する
 
-配布するアプリと DMG は Developer ID で署名し、Apple の公証を受けます。同じリリースの ZIP はアプリ内アップデート用です。手動インストールには DMG を使用してください。
+アプリと DMG は Developer ID 署名・Apple 公証済みです。同じリリースの ZIP はアプリ内アップデート用です。手動インストールには DMG を使用してください。
 
 ## アップデート
 
